@@ -1,6 +1,6 @@
 # L'Évasion du Donjon
 
-Projet de Alexandre Mackay (A) et Enzo Lameley (B) - TD13-16 Structures de données & Algorithmique, EIGSI
+Projet de Pierre Mingam (A) et Vincente Romain (B) - TD13-16 Structures de données & Algorithmique, EIGSI
 
 ## Le jeu
 
